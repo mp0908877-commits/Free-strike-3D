@@ -1,0 +1,6 @@
+{
+  "name": "Fire Drop",
+  "description": "Fast-paced 3D tactical battle royale shooter on a tropical island with parachute drop, loot crates, gloo walls, shrinking safe zone, and AI combatants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
